@@ -10,43 +10,43 @@
 		</data>
 		<key>Modules/SomeFramework.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		fpDuH3+AJyYTCjv+DrbkFEAVVss=
+		BUmeY4b2JV1ker8zSlsj/AnN1RA=
 		</data>
 		<key>Modules/SomeFramework.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		DKBz+Nf61l84f5KbYx6bve1+H6Y=
+		6nuJD6rc/8SQZCyzxVBczyG4ggg=
 		</data>
 		<key>Modules/SomeFramework.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		utRKBfGOCLtmCezvpHpKlm0kSCM=
+		C0bQmIbdEBsDtSFAdnNXB2h8L5M=
 		</data>
 		<key>Modules/SomeFramework.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		DKBz+Nf61l84f5KbYx6bve1+H6Y=
+		6nuJD6rc/8SQZCyzxVBczyG4ggg=
 		</data>
 		<key>Modules/SomeFramework.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		qInO97hswCNBwjxxF279FNddxN0=
+		9w0qon0kn+DuzUJBFpnivixlzew=
 		</data>
 		<key>Modules/SomeFramework.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		fpDuH3+AJyYTCjv+DrbkFEAVVss=
+		BUmeY4b2JV1ker8zSlsj/AnN1RA=
 		</data>
 		<key>Modules/SomeFramework.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		Ju4M8mtzGrfABvbOmoDipfJiZv8=
+		dpa3XuUZqXmFOPr5b316tXEfF6w=
 		</data>
 		<key>Modules/SomeFramework.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		K1hXlgJYZl/+UKOGGUPgIll1fL8=
+		9pFLfbfhI+U//T6KWXmJ6YB7e3g=
 		</data>
 		<key>Modules/SomeFramework.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		Ju4M8mtzGrfABvbOmoDipfJiZv8=
+		dpa3XuUZqXmFOPr5b316tXEfF6w=
 		</data>
 		<key>Modules/SomeFramework.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		twMleKJQpOjeFeKMn/bl0CJACuo=
+		8Xx0MRra+tyJB5WlPvGh4VFxjNs=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -55,70 +55,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			c4r0HfMjvhP8oB57i+qbEmpLCW93XLEFoaY3kcljNWM=
+			GLcpqVP3TEwO6teGBd/80FbjxWA8UEbJhoWG3F4eulI=
 			</data>
 		</dict>
 		<key>Modules/SomeFramework.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sJd3zfrpimINGCC5dFVyM4SoCo/c4RFuC6orwOKBT3M=
+			XzLIw5f2dWqZ5anOC0sGEmZapE8xIWS5Gx//cF0AuS0=
 			</data>
 		</dict>
 		<key>Modules/SomeFramework.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WSNPz7nVGnZa+2rOPtNedK9Ir12oldT01Qhvpc2G5Lg=
+			cRF44TpbJtngBafUWCe7Xha7wDCAAIeb5v5EarxsbbQ=
 			</data>
 		</dict>
 		<key>Modules/SomeFramework.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			sJd3zfrpimINGCC5dFVyM4SoCo/c4RFuC6orwOKBT3M=
+			XzLIw5f2dWqZ5anOC0sGEmZapE8xIWS5Gx//cF0AuS0=
 			</data>
 		</dict>
 		<key>Modules/SomeFramework.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aylu22GfiEs3p5fIbO/RIgtWKQkch9paT3xgZi0MGfw=
+			Wyg2gay4IB7DGAub/5VxQo3N1BjXEdCPX4gemQHMDmE=
 			</data>
 		</dict>
 		<key>Modules/SomeFramework.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			c4r0HfMjvhP8oB57i+qbEmpLCW93XLEFoaY3kcljNWM=
+			GLcpqVP3TEwO6teGBd/80FbjxWA8UEbJhoWG3F4eulI=
 			</data>
 		</dict>
 		<key>Modules/SomeFramework.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ocr9wIrp1ZccA/VHHhCQr0pYNqr7eQSlg5r0lS12bOw=
+			GhsZUxcx6VfZqDWZu+HvuDhSAJLytzxGy0bqR6H7m4c=
 			</data>
 		</dict>
 		<key>Modules/SomeFramework.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qmhKkVEVKJi2vMNAxtjh02aeKHJ7YW7xUoSuwrg9inM=
+			eH4leEE5J2RB2swji5T5EZyFStTn7QD/3Xk+43gTlRc=
 			</data>
 		</dict>
 		<key>Modules/SomeFramework.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ocr9wIrp1ZccA/VHHhCQr0pYNqr7eQSlg5r0lS12bOw=
+			GhsZUxcx6VfZqDWZu+HvuDhSAJLytzxGy0bqR6H7m4c=
 			</data>
 		</dict>
 		<key>Modules/SomeFramework.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			UfcwygEyJiNQJuYNKU9NqNFT5Er+x2qiutZxCKMvksE=
+			ia8YrcQIr3bB4P+eZVkfzYIkL0FJZffcR5U7kkR4k0U=
 			</data>
 		</dict>
 	</dict>

@@ -21,8 +21,8 @@
         "children": [
           {
             "kind": "Var",
-            "name": "someFrameworkManager",
-            "printedName": "someFrameworkManager",
+            "name": "shared",
+            "printedName": "shared",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -32,15 +32,16 @@
               }
             ],
             "declKind": "Var",
-            "usr": "s:13SomeFramework0aB7ManagerC04somebC0ACvpZ",
-            "mangledName": "$s13SomeFramework0aB7ManagerC04somebC0ACvpZ",
+            "usr": "s:13SomeFramework0aB7ManagerC6sharedACvpZ",
+            "mangledName": "$s13SomeFramework0aB7ManagerC6sharedACvpZ",
             "moduleName": "SomeFramework",
             "static": true,
             "declAttributes": [
               "HasInitialValue",
               "Final",
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "hasStorage": true,
             "accessors": [
@@ -57,8 +58,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:13SomeFramework0aB7ManagerC04somebC0ACvgZ",
-                "mangledName": "$s13SomeFramework0aB7ManagerC04somebC0ACvgZ",
+                "usr": "s:13SomeFramework0aB7ManagerC6sharedACvgZ",
+                "mangledName": "$s13SomeFramework0aB7ManagerC6sharedACvgZ",
                 "moduleName": "SomeFramework",
                 "static": true,
                 "implicit": true,
@@ -85,8 +86,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:13SomeFramework0aB7ManagerC04somebC0ACvsZ",
-                "mangledName": "$s13SomeFramework0aB7ManagerC04somebC0ACvsZ",
+                "usr": "s:13SomeFramework0aB7ManagerC6sharedACvsZ",
+                "mangledName": "$s13SomeFramework0aB7ManagerC6sharedACvsZ",
                 "moduleName": "SomeFramework",
                 "static": true,
                 "implicit": true,
@@ -107,8 +108,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:13SomeFramework0aB7ManagerC04somebC0ACvMZ",
-                "mangledName": "$s13SomeFramework0aB7ManagerC04somebC0ACvMZ",
+                "usr": "s:13SomeFramework0aB7ManagerC6sharedACvMZ",
+                "mangledName": "$s13SomeFramework0aB7ManagerC6sharedACvMZ",
                 "moduleName": "SomeFramework",
                 "static": true,
                 "implicit": true,
@@ -136,7 +137,8 @@
             "mangledName": "$s13SomeFramework0aB7ManagerC10getVersionSSyF",
             "moduleName": "SomeFramework",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "funcSelfKind": "NonMutating"
           }
@@ -146,7 +148,8 @@
         "mangledName": "$s13SomeFramework0aB7ManagerC",
         "moduleName": "SomeFramework",
         "declAttributes": [
-          "AccessControl"
+          "AccessControl",
+          "RawDocComment"
         ],
         "hasMissingDesignatedInitializers": true,
         "conformances": [
